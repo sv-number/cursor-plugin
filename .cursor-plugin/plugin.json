@@ -1,0 +1,18 @@
+{
+  "name": "sv-number",
+  "displayName": "SV Number",
+  "version": "1.0.0",
+  "description": "Rent a private phone number in any country and receive SMS codes from inside the agent.",
+  "author": {
+    "name": "SV Number",
+    "email": "299902966+sv-number@users.noreply.github.com"
+  },
+  "homepage": "https://sms-verification-number.com/en/number-for-ai-agents/",
+  "repository": "https://github.com/sv-number/cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["sms", "receive-sms", "phone-number", "otp", "temp-number", "mcp"],
+  "category": "integrations",
+  "tags": ["sms", "receive-sms", "phone-number", "otp", "mcp"],
+  "mcpServers": "./mcp.json"
+}
