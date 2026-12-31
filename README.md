@@ -18,6 +18,7 @@ A cancelled activation returns the money to the balance. Finish an activation af
 
 ## Links
 
+- [sms-activate compatible API](https://sms-verification-number.com/en/api-sms-activate/)
 - [SV Number for AI agents](https://sms-verification-number.com/en/number-for-ai-agents/)
 - [MCP server source](https://github.com/sv-number/mcp-server)
 
